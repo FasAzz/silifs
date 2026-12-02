@@ -36,7 +36,7 @@ HTML_TEMPLATE = """
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>SiliFS — Cluster Monitoring Dashboard</title>
+    <title>SiliFS Cluster Monitor</title>
     <style>
         :root {
             --bg-deep: #060911;
